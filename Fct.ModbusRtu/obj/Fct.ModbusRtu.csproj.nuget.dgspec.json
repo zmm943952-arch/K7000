@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Alvin\\1.Project\\5.ZhiRuiJia\\Flash\\Project\\FCT_Auto\\Fct.ModbusRtu\\Fct.ModbusRtu.csproj": {}
+  },
+  "projects": {
+    "D:\\Alvin\\1.Project\\5.ZhiRuiJia\\Flash\\Project\\FCT_Auto\\Fct.ModbusRtu\\Fct.ModbusRtu.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Alvin\\1.Project\\5.ZhiRuiJia\\Flash\\Project\\FCT_Auto\\Fct.ModbusRtu\\Fct.ModbusRtu.csproj",
+        "projectName": "Fct.ModbusRtu",
+        "projectPath": "D:\\Alvin\\1.Project\\5.ZhiRuiJia\\Flash\\Project\\FCT_Auto\\Fct.ModbusRtu\\Fct.ModbusRtu.csproj",
+        "packagesPath": "C:\\Users\\86180\\.nuget\\packages\\",
+        "outputPath": "D:\\Alvin\\1.Project\\5.ZhiRuiJia\\Flash\\Project\\FCT_Auto\\Fct.ModbusRtu\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\86180\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "NModbus4": {
+              "target": "Package",
+              "version": "[2.1.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

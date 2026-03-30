@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = USB2IICDllHostProbe
+build_property.ProjectDir = D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\USB2IIC\USB2IICDllHostProbe\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

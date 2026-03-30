@@ -1,0 +1,11 @@
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\bin\Release\net48\NModbus4.dll
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\obj\Release\net48\YK_DAQ20081_ReadCH1Voltage.csproj.AssemblyReference.cache
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\obj\Release\net48\YK_DAQ20081_ReadCH1Voltage.GeneratedMSBuildEditorConfig.editorconfig
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\obj\Release\net48\YK_DAQ20081_ReadCH1Voltage.AssemblyInfoInputs.cache
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\obj\Release\net48\YK_DAQ20081_ReadCH1Voltage.AssemblyInfo.cs
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\obj\Release\net48\YK_DAQ20081_ReadCH1Voltage.csproj.CoreCompileInputs.cache
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\obj\Release\net48\YK_DAQ20.C245A2A5.Up2Date
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\bin\Release\net48\YK_DAQ20081.dll
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\bin\Release\net48\YK_DAQ20081.pdb
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\obj\Release\net48\YK_DAQ20081.dll
+D:\Alvin\1.Project\5.ZhiRuiJia\Flash\Project\FCT_Auto\Acquire\obj\Release\net48\YK_DAQ20081.pdb

@@ -1,0 +1,5 @@
+d:\Alvin\1.Project\5.ZhiRuiJia\Flash\FCT_Auto\Acquire\obj\Debug\net6.0\YK_DAQ20081_ReadCH1Voltage.csproj.AssemblyReference.cache
+d:\Alvin\1.Project\5.ZhiRuiJia\Flash\FCT_Auto\Acquire\obj\Debug\net6.0\YK_DAQ20081_ReadCH1Voltage.GeneratedMSBuildEditorConfig.editorconfig
+d:\Alvin\1.Project\5.ZhiRuiJia\Flash\FCT_Auto\Acquire\obj\Debug\net6.0\YK_DAQ20081_ReadCH1Voltage.AssemblyInfoInputs.cache
+d:\Alvin\1.Project\5.ZhiRuiJia\Flash\FCT_Auto\Acquire\obj\Debug\net6.0\YK_DAQ20081_ReadCH1Voltage.AssemblyInfo.cs
+d:\Alvin\1.Project\5.ZhiRuiJia\Flash\FCT_Auto\Acquire\obj\Debug\net6.0\YK_DAQ20081_ReadCH1Voltage.csproj.CoreCompileInputs.cache

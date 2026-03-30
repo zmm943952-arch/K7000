@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "fbv3VWmAZIc=",
+  "success": true,
+  "projectFilePath": "D:\\Alvin\\1.Project\\5.ZhiRuiJia\\Flash\\Project\\FCT_Auto\\Fct.ModbusRtu\\Fct.ModbusRtu.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\86180\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\86180\\.nuget\\packages\\nmodbus4\\2.1.0\\nmodbus4.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
